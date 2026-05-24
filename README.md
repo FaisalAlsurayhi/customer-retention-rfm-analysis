@@ -6,6 +6,14 @@
 
 805,549 clean transactions resolve into 5,878 known customers and GBP 17.7M in revenue. The business is highly concentrated: Champions are only 22.1% of customers, but they generate 68.4% of revenue, while the largest segment by count, Lost, contributes just 3.8%.
 
+## Results Preview
+
+![RFM segment bars](outputs/rfm_segments.png)
+
+![RFM heatmap](outputs/rfm_heatmap.png)
+
+![Cohort retention heatmap](outputs/cohort_retention.png)
+
 ## Dataset
 
 The analysis uses the UCI Online Retail II dataset: two years of transactions from a UK-based online gift retailer, covering December 1, 2009 through December 9, 2011. The raw workbook has two sheets, `Year 2009-2010` and `Year 2010-2011`, with 1,067,371 rows before cleaning.
@@ -63,11 +71,3 @@ python scripts/02_cleaning.py
 python scripts/03_rfm.py
 python scripts/04_cohort_retention.py
 ```
-
-## Screenshots
-
-![RFM segment bars](outputs/rfm_segments.png)
-
-![RFM heatmap](outputs/rfm_heatmap.png)
-
-![Cohort retention heatmap](outputs/cohort_retention.png)
